@@ -35,7 +35,7 @@ Tests are supposed to be executed after every change disregard if you change beh
 ## Unit Test Structure and Conventions in DOL
 
 ### Superstructure
-* unit tests are in a separate project called `UnitTests` so that they are isolated and can be run independent of integration tests
+* unit tests are in a separate namespace in the "Tests" project
 * test class names and test file names are prefixed by `UT_` so you can easily spot them in the IDE and distinguish them from the production class (file)
 * fakes that are used by more than one TestFixture are in a separate file; special fakes are in the same file
 
