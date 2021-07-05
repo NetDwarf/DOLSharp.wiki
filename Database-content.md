@@ -4,6 +4,7 @@ The public DB from Eve-of-Darkness github will be the golden source for that.
 ## On Windows 10
 
 Go into the [Eve-of-Darkness/public-db](https://github.com/Eve-of-Darkness/db-public) github repo.
+
 There's no release define for this repo, so you can download the latest image via the "code" button and "Download ZIP" :
 
 [[/images/db-1.png]]
