@@ -1,5 +1,5 @@
-## For Windows 10
+## On Windows 10
 
 Download MariaDB
 
-## For Linux 
+## On Linux 
