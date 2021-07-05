@@ -32,3 +32,22 @@ After a few minutes, your database is populated with all the data for NPC, items
 
 ## On Linux 
 
+To populate the database, you need first to go into the [Eve-of-Darkness/public-db](https://github.com/Eve-of-Darkness/db-public) github repo.
+
+There's no release define for this repo, so you can download the latest image via the "code" button and "Download ZIP" :
+
+[[/images/db-1.png]]
+
+Extract this archive in a dedicated directory : 
+
+    unzip db-public-master.zip
+    cd db-public-master
+
+Then go into the "src/scripts/config" folder : 
+
+    cd src/scripts/config
+
+Move the file as per below : 
+
+    mv config.example.yml config.yml
+
