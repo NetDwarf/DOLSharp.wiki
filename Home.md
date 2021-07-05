@@ -2,7 +2,7 @@
 
 ## General information
 
-+ [DOL server history](History)
++ [DOL history](History)
 + [DOL Components](Components)
 
 ## Initial server setup
