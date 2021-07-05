@@ -30,7 +30,7 @@
 + [Slash Commands](Slash-commands)
 + [Teleporter](Add-Teleporter)
 
-## Server coding : 
+## Coding : 
 
 + [Git CLI Setup and Workflows](GitBashIntro)
 + [Unit Testing](Unit-Testing)
