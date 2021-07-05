@@ -7,29 +7,29 @@
 
 ## Initial server setup
 
-+ [Database creation](Database creation)
++ [Database creation](Database-creation)
 + [Database](Database)
-+ [Database content](Database content)
-+ [Server release](Server release)
-+ [Database link](Database link)
++ [Database content](Database-content)
++ [Server release](Server-release)
++ [Database link](Database-link)
 
 ## Server launch
 
-+ [Launching the server](Launching the server)
-+ [Client connection](Client connection)
++ [Launching the server](Launching-the-server)
++ [Client connection](Client-connection)
 
 ## Server administration
 
-+ [Basic server parameters](Basic server parameters)
++ [Basic server parameters](Basic-server-parameters)
 + [Server Config](serverconfig.xml)
-+ [Database link setup](Database link setup)
-+ [Defining Admin/Gamemaster](Defining Admin Gamemaster)
-+ [Restrict Auto-Account creation](Restrict Auto-Account creation)
++ [Database link setup](Database-link-setup)
++ [Defining Admin/Gamemaster](Defining-Admin-Gamemaster)
++ [Restrict Auto-Account creation](Restrict-Auto-Account-creation)
 
 ## Server customization 
 
 + [Slash Commands](Slash-commands)
-+ [Add teleporter](Add teleporter)
++ [Add teleporter](Add-teleporter)
 
 ## Server coding : 
 
@@ -41,5 +41,5 @@
 
 ## Tools & ressources : 
 
-+ [DOL loader](DOL loader)
++ [DOL loader](DOL-loader)
 
