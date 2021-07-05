@@ -52,6 +52,7 @@ Move the file as per below :
     mv config.example.yml config.yml
 
 Go into the "src/scripts/bin/linux" directory and launch "concat" : 
+
     cd ../bin/linux
     ./concat
 
