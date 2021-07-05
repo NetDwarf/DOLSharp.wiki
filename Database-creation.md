@@ -28,7 +28,7 @@ Once connected, clic on your curent session and right-clic to select the menu "C
 
 [[/images/mariadb-5.png]]
 
-In the next screen, indicate the database name "dol" and validate : 
+In the next screen, indicate the database name "dol" with the characterset "ut8_general_ci" and validate : 
 
 [[/images/mariadb-6.png]]
 
