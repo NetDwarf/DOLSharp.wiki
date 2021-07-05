@@ -12,7 +12,7 @@
 + [Server release](Server-release)
 + [Database link](Database-link)
 
-## Server launch
+## Server launch & access
 
 + [Launching the server](Launching-the-server)
 + [Client connection](Client-connection)
