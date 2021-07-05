@@ -51,3 +51,17 @@ Move the file as per below :
 
     mv config.example.yml config.yml
 
+Go into the "src/scripts/bin/linux" directory and launch "concat" : 
+    cd ../bin/linux
+    ./concat
+
+A file named "public-db.sql" should be created in this folder after "concat" processing is completed.
+
+Populate the "dol" database with this file : 
+
+    mysql -u root -p -b dol < ./public-db.sql
+
+After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server :)
+
+
+
