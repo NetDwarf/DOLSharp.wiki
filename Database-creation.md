@@ -1,5 +1,10 @@
+The data storage for the DOL server requires a database : the one which will be created is via MariaDB.
+
 ## On Windows 10
 
-Download MariaDB
+The first step is to [download MariaDB](https://mariadb.org/download/) and to install the program : 
+
+
+
 
 ## On Linux 
