@@ -20,8 +20,7 @@
 ## Server administration
 
 + [Server Configuration](serverconfig.xml)
-+ [Database link setup](Database-link-setup)
-+ [Database](Database)
++ [Database type setup](Database)
 + [Defining Admin/Gamemaster](Defining-Admin-Gamemaster)
 + [Restrict Auto-Account creation](Restrict-Auto-Account-creation)
 + [Backup the database](backup-database)
