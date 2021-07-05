@@ -8,6 +8,11 @@ A DOS console should appear and after a few minutes the message "GameServer is n
 
 [[/images/launch-1.png]]
 
-Nice !
+Nice job !
 
 ## On Linux 
+
+Go in the release directory of your DOL server and launch the program "DOLServer.exe" via mono : 
+
+
+
