@@ -10,7 +10,7 @@ If you intend to have your client and server on the same machine for testing pur
 
 Else you will have to indicate the local IP address of your machine where the DOL server will run or the external IP address if you intend to give access to external users.
 
-In the Database directory, you need to indicate the username "root" and his password to access your MariaDB database. You have also to select the "Database type" to "MySQL" : 
+In the Database tab, you need to indicate the username "root" and his password to access your MariaDB database. You have also to select the "Database type" to "MySQL" : 
 
 [[/images/link-2.png]]
 
