@@ -8,7 +8,6 @@
 ## Initial server setup
 
 + [Database creation](Database-creation)
-+ [Database](Database)
 + [Database content](Database-content)
 + [Server release](Server-release)
 + [Database link](Database-link)
@@ -23,6 +22,7 @@
 + [Basic server parameters](Basic-server-parameters)
 + [Server Config](serverconfig.xml)
 + [Database link setup](Database-link-setup)
++ [Database](Database)
 + [Defining Admin/Gamemaster](Defining-Admin-Gamemaster)
 + [Restrict Auto-Account creation](Restrict-Auto-Account-creation)
 
