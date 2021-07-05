@@ -19,8 +19,7 @@
 
 ## Server administration
 
-+ [Basic server parameters](Basic-server-parameters)
-+ [Server Config](serverconfig.xml)
++ [Server Configuration](serverconfig.xml)
 + [Database link setup](Database-link-setup)
 + [Database](Database)
 + [Defining Admin/Gamemaster](Defining-Admin-Gamemaster)
