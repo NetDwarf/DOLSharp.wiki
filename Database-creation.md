@@ -84,9 +84,11 @@ Complete the password setup as below :
     exit;
 
 Restart the database server : 
+
     sudo systemctl restart mariadb
 
 And check the job is running fine : 
+
     sudo systemctl status mariadb
 
 A message should indicate the service is running sucessfully.
