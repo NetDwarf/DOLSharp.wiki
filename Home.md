@@ -1,5 +1,10 @@
 # Welcome to the DOL Server wiki!
 
+## General information
+
++ [DOL server history](History)
++ [DOL Components](Components)
+
 ## Getting Started Topics :
 
 + [Database](Database)
