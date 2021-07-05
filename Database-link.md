@@ -20,3 +20,10 @@ Your server is now ready to be launched !
 
 ## On Linux 
 
+Go into the DOL release directory extracted in the previous step.
+
+You can launch the program "DOLConfig.exe" but we need to have "mono" installed before : 
+
+    sudo apt install -y mono-complete
+
+ss 
