@@ -24,6 +24,14 @@ Connect to your MariaDB server, via the user "root" and the password defined pre
 
 [[/images/mariadb-4.png]]
 
+Once connected, clic on your curent session and right-clic to select the menu "Create a new > Database" 👍 
 
+[[/images/mariadb-5.png]]
+
+In the next screen, indicate the database name "dol" and validate : 
+
+[[/images/mariadb-6.png]]
+
+That's it, your DOL database has been created !
 
 ## On Linux 
