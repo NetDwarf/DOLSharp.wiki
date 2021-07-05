@@ -10,7 +10,9 @@ In general you can also use GUI tools for it, however in my opinion they hide to
 1. Sign up on Github
 2. Login on Github
 3. Visit https://github.com/Dawn-of-Light/DOLSharp
-4. Click fork [[/GitFork.png]]
+4. Click fork 
+![GitFork](https://user-images.githubusercontent.com/57635141/124429161-cfa80180-dd6d-11eb-8ce8-38181d38269f.png)
+
 
 ## Install git bash
 
