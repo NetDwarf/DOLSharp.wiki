@@ -12,7 +12,7 @@ The first big release came in November 2003 under the version v1.4, "our big muc
 
 Most of the response was positive and two weeks after version v1.4.1 was released.
 
-Since that date, the DOL project is evolving and the sources are now on the [Github portal](https://github.com/Dawn-of-Light/DOLSharp).
+Since that date, the DOL project is evolving and the latest sources are now available on the [Github portal](https://github.com/Dawn-of-Light/DOLSharp).
 
 
 <i>Source :</i>
