@@ -40,5 +40,6 @@
 
 ## Tools & ressources : 
 
++ [Loki1976 custom scripts](https://github.com/Loki1976/DOL-Custom-Scripts)
 + [DOL loader](DOL-loader)
 
