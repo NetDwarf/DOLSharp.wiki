@@ -1,6 +1,4 @@
 # Unit Testing
-Disclaimer: I am a novice, so take everything with a shaker of salt and as food for thought. However it would be nice if conventiones are adhered to. Suggestions are of course welcome. 
-
 
 ## Unit Tests at a Glance
 
