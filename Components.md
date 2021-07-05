@@ -1,5 +1,7 @@
 ## Server side
 
+[[/images/DOL.png]]
+
 Dawn of Light (DOL) server is composed of the below components : 
 - The game server : the engine which accepts logins and integrate the various game activities (combat, weather, ...)
 - The database : the DOL universe content from players equipment data until quests, spells or NPC is stored in this database. 
