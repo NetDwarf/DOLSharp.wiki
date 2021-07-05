@@ -28,7 +28,7 @@
 ## Server customization 
 
 + [Slash Commands](Slash-commands)
-+ [Add teleporter](Add-teleporter)
++ [Teleporter](Teleporter)
 
 ## Server coding : 
 
