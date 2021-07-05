@@ -9,7 +9,7 @@ There's no release define for this repo, so you can download the latest image vi
 
 [[/images/db-1.png]]
 
-Extract this archive in a dedicated directory and go into "public-db-master/src/scripts/config".
+Extract this archive in a dedicated directory and go into the "public-db-master/src/scripts/config" folder.
 
 Rename the file "config.template.xml" to "config.xml" : 
 
