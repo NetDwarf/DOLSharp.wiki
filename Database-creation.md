@@ -18,4 +18,12 @@ Once the installation of the server is completed, you should have a new shortcut
 
 This tool will be useful for the next steps.
 
+Launch HeidiSQL in order to create a new database for DOL. 
+
+Connect to your MariaDB server, via the user "root" and the password defined previously. Please note the type of network must be "MariaDB or MySQL" for this session : 
+
+[[/images/mariadb-4.png]]
+
+
+
 ## On Linux 
