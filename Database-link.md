@@ -12,7 +12,7 @@ Else you will have to indicate the local IP address of your machine where the DO
 
 In the Database tab, you need to indicate the username "root" and his password to access your MariaDB database. You have also to select the "Database type" to "MySQL" : 
 
-[[/images/link-3.png]]
+[[/images/link-2.png]]
 
 Once done, validate your settings with the "Save configuration" button.
 
