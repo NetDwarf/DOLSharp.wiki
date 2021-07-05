@@ -6,6 +6,8 @@ Dawn of Light (DOL) server is composed of the below components :
 
 ## Client side
 
+[[/images/daoc.png]]
+
 The DOL client requires two components to work : 
 - The game client : the actual Dark Age of Camelot (DAOC) official game. This one is available free to download on the DAOC website
 - The portal client : the program which let you manage the connection to custom servers
