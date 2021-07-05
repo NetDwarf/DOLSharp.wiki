@@ -50,7 +50,7 @@ Once done, validate your settings with the "Save configuration" button and close
 
 Your server is now ready to be launched !
 
-Below is for informative purpose the "serverconfig.xml" file used : 
+Below is for informative purpose the "serverconfig.xml" file generated in the "config" directory : 
 
     <?xml version="1.0" standalone="yes"?>
     <root>
