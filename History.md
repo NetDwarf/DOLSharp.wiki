@@ -4,6 +4,8 @@ The premises of the Dawn of Light emulator appeared in January 2002 (3 months af
 
 ## Birth of DOL
 
+[[/images/dol_logo.png]]
+
 In December 2002, has emerged the idea to change the language of the project from C++ to C#, and March 2003 the idea of DOL was born : the framework was completely rewritten and it became open source, compared to CoAD, so that other people could contribute to the project. 
 
 The first big release came in November 2003 under the version v1.4, "our big much hyped release" according to Corillian, the former DOL Project Lead. 
