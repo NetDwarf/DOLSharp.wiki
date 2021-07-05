@@ -14,3 +14,6 @@ Extract this archive file in a dedicated directory for your DOL server.
 
 ## On Linux
 
+Proceed on the same way than for Windows10, via the [DOL github repo](https://github.com/Dawn-of-Light/DOLSharp) and download the Linux archive release named "DOLServer_linux_net45_release.zip".
+
+Extract this archive file in a dedicated directory for your DOL server.
