@@ -20,9 +20,9 @@
 ## Server administration
 
 + [Server Configuration](serverconfig.xml)
-+ [Database type setup](Database)
 + [Defining Admin/Gamemaster](Defining-Admin-Gamemaster)
 + [Restrict Auto-Account creation](Restrict-Auto-Account-creation)
++ [Database type setup](Database)
 + [Backup the database](backup-database)
 
 ## Server customization 
