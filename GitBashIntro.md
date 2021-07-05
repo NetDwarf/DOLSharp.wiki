@@ -49,7 +49,7 @@ In general you can also use GUI tools for it, however in my opinion they hide to
 `git show <commit>` shows diff of this commit alone (patch style)  
 `git show <commit>:<filePath>` shows file at the point in history where this commit is  
 
-![GitLayers](https://user-images.githubusercontent.com/57635141/124429264-f1a18400-dd6d-11eb-810b-f4e4b94ae7b2.png)
+[[/images/GitLayers.png|Git Layers]]
 
 It's important to note, that (commit) history is detached from the file system. So if you change a file this change is obviously not in the commit history. This can be seen when doing `git status` (in red). Before you commit anything you need to tell git what you want to actually commit and this happens by staging via `git add`. Files that are staged are shown in green in `git status`. Note: Files can both be staged and unstaged at the same time, that means that only parts of the file changes were staged.
 
