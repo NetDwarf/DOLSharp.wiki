@@ -29,6 +29,7 @@
 
 + [Slash Commands](Slash-commands)
 + [Teleporters](Add-Teleporter)
++ [Discovering Mob/NPCTemplate tables](Mob-NPCTemplate)
 
 ## Coding : 
 
