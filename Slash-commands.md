@@ -26,9 +26,9 @@
 <br>/player allchars <PlayerName>
 <br>
 <br><b>Command Debug :</b>
-<br>/debug on <then hit f12 to fly>
-<br>/*j <shows all jump locs>
-<br>/*j <name>
+<br>/debug on &lt; then hit f12 to fly &gt; 
+<br>/*j &lt; shows all jump loss &gt; 
+<br>/*j &lt; name &gt; 
 <br>
 <br><b>Command Item :</b>
 <br>/item blank - creates a blank item
